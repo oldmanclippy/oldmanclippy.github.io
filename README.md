@@ -4,7 +4,7 @@
 
 [Soul of Anatolia DLC](https://www.google.com/maps/d/edit?mid=10JRRN6i7lxvLaiRJYiOnOdvcxfYr7jE&usp=sharing)
 ## Other Maps
-[Project Japan 1.1.9 for ETS2 1.59](https://i.ibb.co/SD7zkwd4/project-japan-119-159.png) (still current as of 1.1.12 for ETS2 1.62)
+[Project Japan 1.1.9 for ETS2 1.59](https://i.ibb.co/zHNB5tN5/project-japan-119-159.png) (still current as of 1.1.12 for ETS2 1.62)
 
 [Sports in ATS and ETS2](https://www.google.com/maps/d/edit?mid=18QbeLdkiZounqC4TTF0mMxun31qQg98&usp=sharing)
 ## My SCS Forum Threads
